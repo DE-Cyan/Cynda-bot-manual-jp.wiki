@@ -1,1 +1,1 @@
-Welcome to the Cynda-bot-manual-jp wiki!
+マニュアルを記載しています。
